@@ -77,4 +77,4 @@ pwsh .\scripts\Test-BackupSignal.ps1 -StatusPath .\samples\backup-status.json
 
 ## Author
 
-Matthew Gray (`cutterofstones`) — built for learning and job applications.
+cutterofstones
