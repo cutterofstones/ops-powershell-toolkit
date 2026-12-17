@@ -3,6 +3,8 @@
 [![CI](https://github.com/cutterofstones/ops-powershell-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/cutterofstones/ops-powershell-toolkit/actions/workflows/ci.yml)
 
 
+**Why it matters:** same on-call habits in PowerShell — triage a noisy log and gate on a backup health signal with exit codes monitors understand.
+
 Small **PowerShell ops scripts** for portfolio / lab use: parse logs and check a fake backup health signal.
 
 These are **sanitised demos** — not production tooling from any employer.
