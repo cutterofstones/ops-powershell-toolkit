@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run sample scripts
+        shell: pwsh
+        run: |
+          ./scripts/Parse-SampleLog.ps1 -Path ./samples/app.log
+          ./scripts/Test-BackupSignal.ps1 -StatusPath ./samples/backup-status.json
+          if ($LASTEXITCODE -ne 1) { throw "expected exit 1 for unhealthy backup sample" }
+          ./scripts/Test-BackupSignal.ps1 -StatusPath ./samples/backup-status-ok.json
+          if ($LASTEXITCODE -ne 0) { throw "expected exit 0 for healthy backup sample" }

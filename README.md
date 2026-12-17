@@ -1,5 +1,8 @@
 # ops-powershell-toolkit
 
+[![CI](https://github.com/cutterofstones/ops-powershell-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/cutterofstones/ops-powershell-toolkit/actions/workflows/ci.yml)
+
+
 Small **PowerShell ops scripts** for portfolio / lab use: parse logs and check a fake backup health signal.
 
 These are **sanitised demos** — not production tooling from any employer.
