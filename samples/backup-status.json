@@ -1,0 +1,7 @@
+{
+  "jobName": "nightly-db-backup",
+  "lastRunUtc": "2026-03-17T01:00:00Z",
+  "result": "Failed",
+  "freeSpaceGb": 1.2,
+  "message": "Insufficient disk space on volume D:"
+}
